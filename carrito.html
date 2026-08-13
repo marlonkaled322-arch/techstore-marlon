@@ -1,0 +1,114 @@
+<!DOCTYPE html> 
+<html lang="es"> 
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+<title>TechStore - Prueba</title> 
+<link rel="stylesheet" href="css/bootstrap.min.css"> 
+<link rel="stylesheet" href="icons/bootstrap-icons.css"> 
+
+<link rel="stylesheet" href="css/estilos.css"> 
+</head>
+<body>
+  <!-- ===== BARRA 1: utilidades ===== -->
+<div class="bg-light border-bottom py-1">
+  <div class="container d-flex flex-wrap justify-content-end gap-3 small text-primary">
+    <span>Televentas: (601) 000 0000</span>
+    <span>Atención al cliente: (601) 000 0000</span>
+    <a href="rastrea.html" class="text-decoration-none text-primary">Rastrea tu pedido</a>
+    <a href="catalogo.html" class="text-decoration-none text-primary">Catálogo</a>
+    <a href="#" class="text-decoration-none text-primary">PQR</a>
+  </div>
+</div>
+
+ 
+<!-- ===== BARRA 2: logo + buscador + cuenta/carrito ===== -->
+<div class="bg-white py-3 border-bottom">
+  <div class="container d-flex align-items-center gap-3">
+    <a href="index.html" class="navbar-brand fw-bold fs-3 text-primary m-0">
+      <i class="bi bi-pc-display"></i> TechStore
+    </a>
+    <form class="d-flex flex-grow-1" role="search">
+      <div class="input-group">
+        <span class="input-group-text bg-white"><i class="bi bi-search text-primary"></i></span>
+        <input class="form-control" type="search" placeholder="¿Qué buscas hoy?">
+      </div>
+    </form>
+    <a href="login.html" class="text-decoration-none text-center text-primary">
+      <i class="bi bi-person fs-4 d-block"></i>
+      <small>Mi cuenta</small>
+    </a>
+    <a href="carrito.html" class="text-decoration-none text-center text-primary position-relative">
+      <i class="bi bi-cart fs-4 d-block"></i>
+      <small>Mi carrito</small>
+      <span class="position-absolute top-0 start-100 translate-middle badge bg-danger">3</span>
+    </a>
+  </div>
+</div>
+ <!-- ===== tabla del carrito ===== -->
+<div class="container my-5">
+  <h2 class="mb-4"><i class="bi bi-cart3"></i> Mi carrito</h2>
+ 
+  <div class="row g-4">
+ 
+    <!-- Tabla de productos -->
+    <div class="col-lg-8">
+      <table class="table align-middle">
+        <thead class="table-light">
+          <tr>
+            <th>Producto</th>
+            <th>Precio</th>
+            <th>Cantidad</th>
+            <th>Subtotal</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Portátil HP 16GB RAM</td>
+            <td>$2.000.000</td>
+            <td><input type="number" class="form-control" value="1" min="1" style="width:80px"></td>
+            <td>$2.000.000</td>
+            <td><button class="btn btn-sm btn-danger"><i class="bi bi-trash"></i></button></td>
+          </tr>
+          <tr>
+            <td>Monitor LG 24"</td>
+            <td>$700.000</td>
+            <td><input type="number" class="form-control" value="2" min="1" style="width:80px"></td>
+            <td>$1.400.000</td>
+            <td><button class="btn btn-sm btn-danger"><i class="bi bi-trash"></i></button></td>
+          </tr>
+        </tbody>
+      </table>
+ 
+      <a href="catalogo.html" class="btn btn-outline-primary">
+        <i class="bi bi-arrow-left"></i> Seguir comprando
+      </a>
+    </div>
+ 
+    <!-- Resumen -->
+    <div class="col-lg-4">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title mb-3">Resumen de compra</h5>
+          <div class="d-flex justify-content-between"><span>Subtotal</span><span>$3.400.000</span></div>
+          <div class="d-flex justify-content-between"><span>Envío</span><span>Gratis</span></div>
+          <hr>
+          <div class="d-flex justify-content-between fw-bold fs-5">
+            <span>Total</span><span class="text-primary">$3.400.000</span>
+          </div>
+          <button class="btn btn-success w-100 mt-3">
+            <i class="bi bi-bag-check"></i> Finalizar compra
+          </button>
+        </div>
+      </div>
+    </div>
+ 
+  </div>
+</div>
+
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

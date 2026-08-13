@@ -1,0 +1,176 @@
+<!DOCTYPE html> 
+<html lang="es"> 
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+<title>TechStore - Prueba</title> 
+<link rel="stylesheet" href="css/bootstrap.min.css"> 
+<link rel="stylesheet" href="icons/bootstrap-icons.css"> 
+
+<link rel="stylesheet" href="css/estilos.css"> 
+</head>
+<body>
+  <!-- ===== BARRA 1: utilidades ===== -->
+<div class="bg-light border-bottom py-1">
+  <div class="container d-flex flex-wrap justify-content-end gap-3 small text-primary">
+    <span>Televentas: (601) 000 0000</span>
+    <span>Atención al cliente: (601) 000 0000</span>
+    <a href="#" class="text-decoration-none text-primary">Rastrea tu pedido</a>
+    <a href="catalogo.html" class="text-decoration-none text-primary">Catálogo</a>
+    <a href="#" class="text-decoration-none text-primary">PQR</a>
+  </div>
+</div>
+ 
+<!-- ===== BARRA 2: logo + buscador + cuenta/carrito ===== -->
+<div class="bg-white py-3 border-bottom">
+  <div class="container d-flex align-items-center gap-3">
+    <a href="index.html" class="navbar-brand fw-bold fs-3 text-primary m-0">
+      <i class="bi bi-pc-display"></i> TechStore
+    </a>
+    <form class="d-flex flex-grow-1" role="search">
+      <div class="input-group">
+        <span class="input-group-text bg-white"><i class="bi bi-search text-primary"></i></span>
+        <input class="form-control" type="search" placeholder="¿Qué buscas hoy?">
+      </div>
+    </form>
+    <a href="login.html" class="text-decoration-none text-center text-primary">
+      <i class="bi bi-person fs-4 d-block"></i>
+      <small>Mi cuenta</small>
+    </a>
+    <a href="carrito.html" class="text-decoration-none text-center text-primary position-relative">
+      <i class="bi bi-cart fs-4 d-block"></i>
+      <small>Mi carrito</small>
+      <span class="position-absolute top-0 start-100 translate-middle badge bg-danger">3</span>
+    </a>
+  </div>
+</div>
+ 
+<!-- ===== BARRA 3: menú ===== -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+  <div class="container">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav">
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#categorias" role="button" data-bs-toggle="dropdown">
+            Categorías
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#categorias">Portátiles</a></li>
+            <li><a class="dropdown-item" href="#categorias">Computadores de escritorio</a></li>
+            <li><a class="dropdown-item" href="#categorias">Monitores</a></li>
+            <li><a class="dropdown-item" href="#categorias">Tarjetas gráficas</a></li>
+            <li><a class="dropdown-item" href="#categorias">Procesadores</a></li>
+            <li><a class="dropdown-item" href="#categorias">Memorias RAM</a></li>
+            <li><a class="dropdown-item" href="#categorias">Discos SSD</a></li>
+            <li><a class="dropdown-item" href="#categorias">Accesorios</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="#envio">Rastrea tu envío</a></li>
+        <li class="nav-item"><a class="nav-link" href="contacto.html">Contáctanos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#comocomprar">¿Cómo comprar?</a></li>
+        <li class="nav-item"><a class="nav-link" href="#tecnofertas">Tecnofertas</a></li>
+        <li class="nav-item"><a class="nav-link" href="nosotros.html">nosotros</a></li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+
+<div class="container my-5">
+  <h2 class="mb-4">Contáctanos</h2>
+ 
+  <div class="row g-4">
+ 
+    <!-- Formulario -->
+    <div class="col-lg-7">
+      <div class="card shadow-sm">
+        <div class="card-body p-4">
+          <form class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label">Nombre completo</label>
+              <input type="text" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Correo electrónico</label>
+              <input type="email" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Teléfono</label>
+              <input type="tel" class="form-control">
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Tipo de solicitud</label>
+              <select class="form-select" required>
+                <option value="">Elegir...</option>
+                <option>Consulta</option>
+                <option>Solicitud</option>
+                <option>Queja</option>
+                <option>Sugerencia</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label class="form-label">Asunto</label>
+              <input type="text" class="form-control" required>
+            </div>
+            <div class="col-12">
+              <label class="form-label">Mensaje</label>
+              <textarea class="form-control" rows="4" required></textarea>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn btn-primary"><i class="bi bi-send"></i> Enviar mensaje</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+ 
+    <!-- Datos de la empresa -->
+    <div class="col-lg-5">
+      <div class="card shadow-sm h-100">
+        <div class="card-body p-4">
+          <h5 class="mb-3">Otros canales</h5>
+          <ul class="list-unstyled">
+            <li class="mb-3"><i class="bi bi-geo-alt text-primary"></i> Calle 123 #45-67, Tunja</li>
+            <li class="mb-3"><i class="bi bi-telephone text-primary"></i> (601) 000 0000</li>
+            <li class="mb-3"><i class="bi bi-envelope text-primary"></i> contacto@techstore.com</li>
+            <li class="mb-3"><i class="bi bi-clock text-primary"></i> Lun a Vie: 8:00 a.m. - 6:00 p.m.</li>
+          </ul>
+          <a href="#" class="btn btn-outline-primary btn-sm"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="btn btn-outline-primary btn-sm"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="btn btn-outline-primary btn-sm"><i class="bi bi-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+ 
+  </div>
+ 
+  <!-- Seguimiento de solicitudes -->
+  <h4 class="mt-5 mb-3">Mis solicitudes</h4>
+  <table class="table">
+    <thead class="table-light">
+      <tr><th>N°</th><th>Asunto</th><th>Tipo</th><th>Fecha</th><th>Estado</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>#001</td><td>Garantía de portátil</td><td>Queja</td><td>08/08/2026</td>
+        <td><span class="badge bg-warning text-dark">En proceso</span></td>
+      </tr>
+      <tr>
+        <td>#002</td><td>Consulta de stock</td><td>Consulta</td><td>05/08/2026</td>
+        <td><span class="badge bg-success">Respondida</span></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

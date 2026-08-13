@@ -1,0 +1,71 @@
+:root {
+  --primary-color: #2563eb;
+  --secondary-color: #0f172a;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #1f2937;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #eef4ff 0%, #f8fbff 100%);
+}
+
+.hero-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+}
+
+.feature-card,
+.product-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card:hover,
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.5rem rgba(15, 23, 42, 0.08) !important;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+  background-color: #1d4ed8;
+  border-color: #1d4ed8;
+}
+
+/* ===== Banner Portátiles Gamer ===== */
+.banner-gamer {
+  background: linear-gradient(135deg, #2b2b2b 0%, #0d0d0d 60%, #1a1a1a 100%);
+  min-height: 380px;
+}
+
+.banner-img img {
+  max-height: 380px;
+  object-fit: contain;
+}
+
+.titulo-banner {
+  letter-spacing: 1px;
+}
+
+.btn-comprar {
+  background-color: #f5b301;
+  border: none;
+  color: #1a1a1a;
+}
+
+.btn-comprar:hover {
+  background-color: #d99e00;
+  color: #1a1a1a;
+}
+
+@media (max-width: 767px) {
+  .banner-img img {
+    max-height: 220px;
+  }
+}
